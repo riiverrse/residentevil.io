@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resident Evil | The Collection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">RESIDENT <span>EVIL</span></a>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#collection">COLLECTION</a>
+            <a href="#details">GAME DETAILS</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO BANNER -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content" id="heroContent">
+                <p class="eyebrow" id="gameNumber">GAME 01 / 09</p>
+
+                <h1 id="gameTitle">RESIDENT EVIL 0</h1>
+
+                <p class="game-year" id="gameYear">2002</p>
+
+                <p class="hero-description" id="gameDescription">
+                    Experience the beginning of the nightmare.
+                </p>
+
+                <a href="#details" class="main-button">EXPLORE GAME</a>
+            </div>
+
+            <div class="hero-controls">
+                <button id="previousButton" aria-label="Previous game">❮</button>
+                <button id="nextButton" aria-label="Next game">❯</button>
+            </div>
+        </section>
+
+        <!-- GAME COLLECTION -->
+        <section class="collection-section" id="collection">
+            <div class="section-heading">
+                <h2>THE COLLECTION</h2>
+                <p>Games that I've played and completed.</p>
+            </div>
+
+            <div class="carousel-wrapper">
+                <div class="carousel" id="carousel"></div>
+            </div>
+        </section>
+
+        <!-- GAME DETAILS -->
+        <section class="details-section" id="details">
+            <div class="details-heading">
+                <p class="eyebrow">ENTER THE NIGHTMARE</p>
+                <h2 id="detailsTitle">RESIDENT EVIL 0</h2>
+            </div>
+
+            <div class="details-grid">
+                <article class="detail-card">
+                    <span class="detail-number">01</span>
+                    <h3>STORY</h3>
+                    <p id="gameStory"></p>
+                </article>
+
+                <article class="detail-card">
+                    <span class="detail-number">02</span>
+                    <h3>MAIN CHARACTERS</h3>
+                    <p id="gameCharacters"></p>
+                </article>
+
+                <article class="detail-card">
+                    <span class="detail-number">03</span>
+                    <h3>GAME INFORMATION</h3>
+                    <p id="gameInformation"></p>
+                </article>
+            </div>
+
+            <section class="game-video" aria-labelledby="videoHeading">
+                <h3 id="videoHeading">WATCH TRAILER</h3>
+                <div class="video-frame">
+                    <p class="video-placeholder" id="videoPlaceholder">
+                        Add a YouTube link to this game's <code>youtubeUrl</code>
+                        field in <code>script.js</code> to show its video here.
+                    </p>
+                    <iframe id="gameVideo" title="Game video player"
+                        allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen hidden></iframe>
+                </div>
+                <a class="full-video-link" id="fullVideoLink" target="_blank"
+                    rel="noopener noreferrer" hidden>
+                    OPEN FULL VIDEO ON YOUTUBE
+                </a>
+                <p class="video-error" id="videoError" hidden>
+                    Enter a valid YouTube video link in this game's
+                    <code>youtubeUrl</code> field in <code>script.js</code>.
+                </p>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#home" class="logo">RESIDENT <span>EVIL</span></a>
+    
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
